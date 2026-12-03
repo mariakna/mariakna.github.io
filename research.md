@@ -40,9 +40,10 @@ subtitle: Papers, talks, posters etc.
 
 ### Invited talks 
 
-* The challenges and opportunities of recreational reading: Insights from a 70-mln-word corpus of books popular with British children and young people. University of Birmingham, 5 June 2026. [[slides]](/talks/korochkina_uob_june2026.pdf)
-* Learning affixes through text experience: A new theoretical and computational framework. University of Cambridge, 9 October 2025. [[slides]](/talks/korochkina_cbu_talk_091025.pdf)
-* Pre-registraion & Open Materials: The What, Why, and How. 31st annual meeting of the Society for the Scientific Study of Reading, Denmark, 10 July 2024.
+* What morphemes mean and do: From distributed experience to distributed knowledge. **University College London**, 2 December 2026. [[slides]](/talks/korochkina_ucl_2dec26.pdf)
+* The challenges and opportunities of recreational reading: Insights from a 70-mln-word corpus of books popular with British children and young people. **University of Birmingham**, 5 June 2026. [[slides]](/talks/korochkina_uob_june2026.pdf)
+* Learning affixes through text experience: A new theoretical and computational framework. **University of Cambridge**, 9 October 2025. [[slides]](/talks/korochkina_cbu_talk_091025.pdf)
+* Pre-registraion & Open Materials: The What, Why, and How. 31st annual meeting of the **Society for the Scientific Study of Reading**, Denmark, 10 July 2024.
 
 ### Regular talks
 
